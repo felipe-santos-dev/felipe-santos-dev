@@ -69,14 +69,14 @@ Atualmente, meu foco está em:
 <tr>
 <td width="50%" align="center" valign="top">
 
-<h3>Papermill-Twin</h3>
+<h3>PaperTwin</h3>
 
 <img src="https://img.shields.io/badge/JavaScript-6d28d9?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Digital_Twin-1e1b4b?style=flat-square" alt="Digital Twin" />
 
 <p>Gêmeo digital web de uma máquina de papel, com sinótico interativo e interface moderna.</p>
 
-<a href="https://github.com/felipe-santos-dev/Papermill-Twin"><img src="https://img.shields.io/badge/VER_PROJETO-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto Papermill-Twin" /></a>
+<a href="https://github.com/felipe-santos-dev/PaperTwin"><img src="https://img.shields.io/badge/VER_PROJETO-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto PaperTwin" /></a>
 
 </td>
 <td width="50%" align="center" valign="top">
@@ -102,7 +102,7 @@ Atualmente, meu foco está em:
 
 <p>Portfólio pessoal com projetos, stack e contato.</p>
 
-<a href="https://github.com/felipe-santos-dev/meu-portfolio"><img src="https://img.shields.io/badge/VER_PROJETO-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto meu-portfolio" /></a>
+<a href="https://github.com/felipe-santos-dev/meu-portifolio"><img src="https://img.shields.io/badge/VER_PROJETO-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto meu-portfolio" /></a>
 
 </td>
 </tr>
@@ -128,7 +128,7 @@ Atualmente, meu foco está em:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/felipe-santo-devv"><img src="https://img.shields.io/badge/LINKEDIN-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/felipe-santos-devv/"><img src="https://img.shields.io/badge/LINKEDIN-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:fs304570@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-6d28d9?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
 <br/><br/>
