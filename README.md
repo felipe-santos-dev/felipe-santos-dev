@@ -71,10 +71,11 @@ Atualmente, meu foco está em:
 
 <h3>PaperTwin</h3>
 
-<img src="https://img.shields.io/badge/JavaScript-6d28d9?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Digital_Twin-1e1b4b?style=flat-square" alt="Digital Twin" />
+<img src="https://img.shields.io/badge/TypeScript-6d28d9?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-1e1b4b?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/PostgreSQL-1e1b4b?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 
-<p>Gêmeo digital web de uma máquina de papel, com sinótico interativo e interface moderna.</p>
+<p>Gêmeo digital de uma máquina de papel. A API em Node.js e PostgreSQL simula o processo, guarda o histórico e envia os dados em tempo real para a tela. Mais de 1.200 testes automatizados.</p>
 
 <a href="https://github.com/felipe-santos-dev/PaperTwin"><img src="https://img.shields.io/badge/VER_PROJETO-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto PaperTwin" /></a>
 
